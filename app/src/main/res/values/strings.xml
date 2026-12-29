@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Путевой лист</string>
+    <string name="service_name">Считывание заявок</string>
+    <string name="a11y_description">Считывание номера заявки и адреса с экрана для путевого листа</string>
+</resources>
